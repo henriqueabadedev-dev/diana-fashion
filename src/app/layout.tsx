@@ -23,9 +23,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Catálogo Exclusivo — Moda Masculina & Feminina | Pedido no WhatsApp",
+  title: "Diana Fashion — Vivendo o fashion, vestindo qualidade | Ibititá-BA",
   description:
-    "Catálogo online de moda masculina e feminina. Escolha tamanho, cor e envie seu pedido pronto para a atendente no WhatsApp.",
+    "Catálogo online da Diana Fashion (@diana.fashion01). Moda Feminina, Masculina, Infantil e Moda Praia em Ibititá-BA e Região. Fazemos entrega!",
 };
 
 export default function RootLayout({

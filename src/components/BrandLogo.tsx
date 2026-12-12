@@ -11,8 +11,8 @@ export function BrandLogo({
   variant = "on-light",
   className = "h-11 w-11",
 }: BrandLogoProps) {
-  const primary = variant === "on-light" ? "#141414" : "#FFFFFF";
-  const accent = "#C83232";
+  const primary = variant === "on-light" ? "#1E102B" : "#FFFFFF";
+  const accent = "#6D28D9";
 
   return (
     <svg
